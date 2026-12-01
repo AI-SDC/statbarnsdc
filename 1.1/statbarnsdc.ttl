@@ -37,15 +37,15 @@ Amy Tilbrook - University of Edinburgh, Health Data Research UK, ORCID:0000-0002
                                 dcterms:creator "Trupti Padiya - University of the West of England (UWE Bristol), ORCID:0000-0003-4514-4473 " ;
                                 dcterms:description "An Ontology for the Statbarn Framework used in Output Statistical Disclosure Control (OSDC)." ;
                                 dcterms:identifier "https://w3id.org/statbarnsdc" ;
-                                dcterms:issued "2026-11-19"^^xsd:date ;
+                                dcterms:issued "2026-12-1"^^xsd:date ;
                                 dcterms:license <https://opensource.org/licenses/MIT> ;
-                                dcterms:modified "2026-11-19"^^xsd:date ;
+                                dcterms:modified "2026-12-1"^^xsd:date ;
                                 dcterms:publisher "University of the West of England (UWE Bristol)" ;
                                 dcterms:source "https://doi.org/10.5281/zenodo.10054628" ;
                                 dcterms:title "StatbarnSDC Ontology" ;
                                 bibo:doi "https://doi.org/10.5281/zenodo.17143221" ;
                                 bibo:status "http://purl.org/ontology/bibo/status/peerReviewed" ,
-                                            "http://purl.org/ontology/bibo/status/unpublished" ;
+                                            "http://purl.org/ontology/bibo/status/published" ;
                                 vann:preferredNamespacePrefix "sdc" ;
                                 vann:preferredNamespaceUri "https://w3id.org/statbarnsdc#" ;
                                 owl:versionInfo 1.1 ;
@@ -73,7 +73,10 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
 
 ###  https://w3id.org/statbarnsdc#hasEvidence
 :hasEvidence rdf:type owl:ObjectProperty ;
-             rdfs:range :Evidence .
+             rdfs:range :Evidence ;
+             rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+             skos:definition "indicates evidence forming a baisis for risk evaluation" ;
+             skos:prefLabel "hasEvidence" .
 
 
 #################################################################
@@ -543,7 +546,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                 rdfs:subClassOf :Frequencies ;
                 rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                 skos:definition "This class covers frequencies, i.e, counts of things, either in tables (most common), in certain graphs such as histograms or bar charts, or single as in a description of the number of survey participants. This also includes frequencies expressed as a proportion of some total." ;
-                skos:prefLabel "FreqeuncyTable" .
+                skos:prefLabel "FrequencyTable" .
 
 
 ###  https://w3id.org/statbarnsdc#FriedmanTest
