@@ -790,14 +790,14 @@
   } ],
   "http://purl.org/dc/terms/issued" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
-    "@value" : "2026-11-19"
+    "@value" : "2026-12-1"
   } ],
   "http://purl.org/dc/terms/license" : [ {
     "@id" : "https://opensource.org/licenses/MIT"
   } ],
   "http://purl.org/dc/terms/modified" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
-    "@value" : "2026-11-19"
+    "@value" : "2026-12-1"
   } ],
   "http://purl.org/dc/terms/publisher" : [ {
     "@value" : "University of the West of England (UWE Bristol)"
@@ -814,7 +814,7 @@
   "http://purl.org/ontology/bibo/status" : [ {
     "@value" : "http://purl.org/ontology/bibo/status/peerReviewed"
   }, {
-    "@value" : "http://purl.org/ontology/bibo/status/unpublished"
+    "@value" : "http://purl.org/ontology/bibo/status/published"
   } ],
   "http://purl.org/vocab/vann/preferredNamespacePrefix" : [ {
     "@value" : "sdc"
@@ -1538,7 +1538,7 @@
     "@value" : "This class covers frequencies, i.e, counts of things, either in tables (most common), in certain graphs such as histograms or bar charts, or single as in a description of the number of survey participants. This also includes frequencies expressed as a proportion of some total."
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
-    "@value" : "FreqeuncyTable"
+    "@value" : "FrequencyTable"
   } ]
 }, {
   "@id" : "https://w3id.org/statbarnsdc#FriedmanTest",
@@ -3557,7 +3557,16 @@
 }, {
   "@id" : "https://w3id.org/statbarnsdc#hasEvidence",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
+    "@value" : "https://w3id.org/statbarnsdc"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://w3id.org/statbarnsdc#Evidence"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@value" : "indicates evidence forming a baisis for risk evaluation"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@value" : "hasEvidence"
   } ]
 } ]
