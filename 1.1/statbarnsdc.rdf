@@ -37,15 +37,15 @@ Amy Tilbrook - University of Edinburgh, Health Data Research UK, ORCID:0000-0002
         <dcterms:creator>Trupti Padiya - University of the West of England (UWE Bristol), ORCID:0000-0003-4514-4473 </dcterms:creator>
         <dcterms:description>An Ontology for the Statbarn Framework used in Output Statistical Disclosure Control (OSDC).</dcterms:description>
         <dcterms:identifier>https://w3id.org/statbarnsdc</dcterms:identifier>
-        <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dcterms:issued>
+        <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-1</dcterms:issued>
         <dcterms:license rdf:resource="https://opensource.org/licenses/MIT"/>
-        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dcterms:modified>
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-1</dcterms:modified>
         <dcterms:publisher>University of the West of England (UWE Bristol)</dcterms:publisher>
         <dcterms:source>https://doi.org/10.5281/zenodo.10054628</dcterms:source>
         <dcterms:title>StatbarnSDC Ontology</dcterms:title>
         <bibo:doi>https://doi.org/10.5281/zenodo.17143221</bibo:doi>
         <bibo:status>http://purl.org/ontology/bibo/status/peerReviewed</bibo:status>
-        <bibo:status>http://purl.org/ontology/bibo/status/unpublished</bibo:status>
+        <bibo:status>http://purl.org/ontology/bibo/status/published</bibo:status>
         <vann:preferredNamespacePrefix>sdc</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri>https://w3id.org/statbarnsdc#</vann:preferredNamespaceUri>
         <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.1</owl:versionInfo>
@@ -96,6 +96,9 @@ Amy Tilbrook - University of Edinburgh, Health Data Research UK, ORCID:0000-0002
 
     <owl:ObjectProperty rdf:about="https://w3id.org/statbarnsdc#hasEvidence">
         <rdfs:range rdf:resource="https://w3id.org/statbarnsdc#Evidence"/>
+        <rdfs:isDefinedBy>https://w3id.org/statbarnsdc</rdfs:isDefinedBy>
+        <skos:definition>indicates evidence forming a baisis for risk evaluation</skos:definition>
+        <skos:prefLabel>hasEvidence</skos:prefLabel>
     </owl:ObjectProperty>
     
 
@@ -767,7 +770,7 @@ Amy Tilbrook - University of Edinburgh, Health Data Research UK, ORCID:0000-0002
         <rdfs:subClassOf rdf:resource="https://w3id.org/statbarnsdc#Frequencies"/>
         <rdfs:isDefinedBy>https://w3id.org/statbarnsdc</rdfs:isDefinedBy>
         <skos:definition>This class covers frequencies, i.e, counts of things, either in tables (most common), in certain graphs such as histograms or bar charts, or single as in a description of the number of survey participants. This also includes frequencies expressed as a proportion of some total.</skos:definition>
-        <skos:prefLabel>FreqeuncyTable</skos:prefLabel>
+        <skos:prefLabel>FrequencyTable</skos:prefLabel>
     </owl:Class>
     
 
