@@ -75,7 +75,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
 :hasEvidence rdf:type owl:ObjectProperty ;
              rdfs:range :Evidence ;
              rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-             skos:definition "indicates evidence forming a baisis for risk evaluation" ;
+             skos:definition "indicates evidence forming a basis for risk evaluation" ;
              skos:prefLabel "hasEvidence" .
 
 
@@ -97,6 +97,10 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                  rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                  skos:definition "Indicates a decimal value" ;
                  skos:prefLabel "hasDecimalValue" .
+
+
+###  https://w3id.org/statbarnsdc#hasStringValue
+:hasStringValue rdf:type owl:DatatypeProperty .
 
 
 #################################################################
@@ -371,6 +375,18 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                          skos:prefLabel "CorrelationCoefficients" .
 
 
+###  https://w3id.org/statbarnsdc#CountTableEvidence
+:CountTableEvidence rdf:type owl:Class ;
+                    rdfs:subClassOf :Evidence ,
+                                    [ rdf:type owl:Restriction ;
+                                      owl:onProperty :hasDecimalValue ;
+                                      owl:someValuesFrom xsd:decimal
+                                    ] ;
+                    rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                    skos:definition "CountTableEvidence Definition" ;
+                    skos:prefLabel "CountTableEvidence" .
+
+
 ###  https://w3id.org/statbarnsdc#Covariates
 :Covariates rdf:type owl:Class ;
             rdfs:subClassOf :CorrelationCoefficients ;
@@ -401,6 +417,18 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
            rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
            skos:definition "A tabular method for displaying the frequency distribution of two or more categorical variables." ;
            skos:prefLabel "Crosstabs" .
+
+
+###  https://w3id.org/statbarnsdc#DependentVariableEvidence
+:DependentVariableEvidence rdf:type owl:Class ;
+                           rdfs:subClassOf :Evidence ,
+                                           [ rdf:type owl:Restriction ;
+                                             owl:onProperty :hasStringValue ;
+                                             owl:someValuesFrom xsd:string
+                                           ] ;
+                           rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                           skos:definition "DependentVariableEvidence definition" ;
+                           skos:prefLabel "DependentVariableEvidence" .
 
 
 ###  https://w3id.org/statbarnsdc#Differencing
@@ -441,6 +469,18 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                       rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                       skos:definition "Extent to which a construct or measurement is truly distinct from other constructs, showing it measures what it is intended to and not something else." ;
                       skos:prefLabel "DiscriminantValidity" .
+
+
+###  https://w3id.org/statbarnsdc#DoFEvidence
+:DoFEvidence rdf:type owl:Class ;
+             rdfs:subClassOf :Evidence ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :hasDecimalValue ;
+                               owl:someValuesFrom xsd:decimal
+                             ] ;
+             rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+             skos:definition "DoFEvidence Definition" ;
+             skos:prefLabel "DoFEvidence" .
 
 
 ###  https://w3id.org/statbarnsdc#Dominance
@@ -699,6 +739,18 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                    rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                    skos:definition "Statistical test used to compare the means of two independent groups to determine if there is a significant difference between them." ;
                    skos:prefLabel "IndependentTtests" .
+
+
+###  https://w3id.org/statbarnsdc#IndependentVariableEvidence
+:IndependentVariableEvidence rdf:type owl:Class ;
+                             rdfs:subClassOf :Evidence ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty :hasStringValue ;
+                                               owl:someValuesFrom xsd:string
+                                             ] ;
+                             rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                             skos:definition "IndependentVariableEvidence definition" ;
+                             skos:prefLabel "IndependentVariableEvidence" .
 
 
 ###  https://w3id.org/statbarnsdc#InterquartileRange
@@ -960,6 +1012,18 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                        skos:prefLabel "MauchlySphericityTest" .
 
 
+###  https://w3id.org/statbarnsdc#MaxNumberEvidence
+:MaxNumberEvidence rdf:type owl:Class ;
+                   rdfs:subClassOf :Evidence ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :hasDecimalValue ;
+                                     owl:someValuesFrom xsd:decimal
+                                   ] ;
+                   rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                   skos:definition "MaxNumberEvidence definition" ;
+                   skos:prefLabel "MaxNumberEvidence" .
+
+
 ###  https://w3id.org/statbarnsdc#Maximum
 :Maximum rdf:type owl:Class ;
          rdfs:subClassOf :Endpoints ;
@@ -1174,6 +1238,18 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                     rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                     skos:definition "A pseudo R-squared measure for logistic regression." ;
                     skos:prefLabel "NagelkerkeRSquared" .
+
+
+###  https://w3id.org/statbarnsdc#NegativeNumberCountEvidence
+:NegativeNumberCountEvidence rdf:type owl:Class ;
+                             rdfs:subClassOf :Evidence ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty :hasDecimalValue ;
+                                               owl:someValuesFrom xsd:decimal
+                                             ] ;
+                             rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                             skos:definition "NegativeNumberCountEvidence definition" ;
+                             skos:prefLabel "NegativeNumberCountEvidence" .
 
 
 ###  https://w3id.org/statbarnsdc#Noise
@@ -1659,6 +1735,18 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
      skos:prefLabel "Sum" .
 
 
+###  https://w3id.org/statbarnsdc#SumValueEvidence
+:SumValueEvidence rdf:type owl:Class ;
+                  rdfs:subClassOf :Evidence ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :hasDecimalValue ;
+                                    owl:someValuesFrom xsd:decimal
+                                  ] ;
+                  rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                  skos:definition "SumValueEvidence definition" ;
+                  skos:prefLabel "SumValueEvidence" .
+
+
 ###  https://w3id.org/statbarnsdc#Suppression
 :Suppression rdf:type owl:Class ;
              rdfs:subClassOf risk-owl:MitigationControl ;
@@ -1697,6 +1785,30 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                         rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                         skos:definition "An econometric method that estimates systems of simultaneous equations by combining Two-Stage Least Squares (2SLS) with seemingly unrelated regression." ;
                         skos:prefLabel "ThreeStageLeastSquares" .
+
+
+###  https://w3id.org/statbarnsdc#Top2SumValueEvidence
+:Top2SumValueEvidence rdf:type owl:Class ;
+                      rdfs:subClassOf :Evidence ,
+                                      [ rdf:type owl:Restriction ;
+                                        owl:onProperty :hasDecimalValue ;
+                                        owl:someValuesFrom xsd:decimal
+                                      ] ;
+                      rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                      skos:definition "Top2SumValueEvidence definition" ;
+                      skos:prefLabel "Top2SumValueEvidence" .
+
+
+###  https://w3id.org/statbarnsdc#TopNSumValueEvidence
+:TopNSumValueEvidence rdf:type owl:Class ;
+                      rdfs:subClassOf :Evidence ,
+                                      [ rdf:type owl:Restriction ;
+                                        owl:onProperty :hasDecimalValue ;
+                                        owl:someValuesFrom xsd:decimal
+                                      ] ;
+                      rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                      skos:definition "TopNValueEvidence definition" ;
+                      skos:prefLabel "TopNSumValueEvidence" .
 
 
 ###  https://w3id.org/statbarnsdc#TrimmedMean
