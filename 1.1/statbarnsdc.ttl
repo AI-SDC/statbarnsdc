@@ -23,8 +23,8 @@
 <https://w3id.org/statbarnsdc> rdf:type owl:Ontology ;
                                 owl:versionIRI <https://w3id.org/statbarnsdc/1.1> ;
                                 owl:imports <http://www.w3.org/ns/prov-o-20130430> ,
-                                            <https://w3id.org/dpv/2.2/owl#> ,
-                                            <https://w3id.org/dpv/2.2/risk/owl#> ;
+                                            <https://w3id.org/dpv/2.3/owl#> ,
+                                            <https://w3id.org/dpv/2.3/risk/owl#> ;
                                 dcterms:bibliographicCitation "Trupti Padiya, Jim Smith, Felix Ritchie, Elizabeth Green, Amy Tilbrook, StatbarnSDC Ontology, https://w3id.org/statbarnsdc" ;
                                 dcterms:contributor """Jim Smith - University of the West of England (UWE Bristol), ORCID:0000-0001-7908-1859
 
@@ -37,9 +37,9 @@ Amy Tilbrook - University of Edinburgh, Health Data Research UK, ORCID:0000-0002
                                 dcterms:creator "Trupti Padiya - University of the West of England (UWE Bristol), ORCID:0000-0003-4514-4473 " ;
                                 dcterms:description "An Ontology for the Statbarn Framework used in Output Statistical Disclosure Control (OSDC)." ;
                                 dcterms:identifier "https://w3id.org/statbarnsdc" ;
-                                dcterms:issued "2026-12-1"^^xsd:date ;
+                                dcterms:issued "2026-12-03"^^xsd:date ;
                                 dcterms:license <https://opensource.org/licenses/MIT> ;
-                                dcterms:modified "2026-12-1"^^xsd:date ;
+                                dcterms:modified "2026-12-03"^^xsd:date ;
                                 dcterms:publisher "University of the West of England (UWE Bristol)" ;
                                 dcterms:source "https://doi.org/10.5281/zenodo.10054628" ;
                                 dcterms:title "StatbarnSDC Ontology" ;
@@ -75,7 +75,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
 :hasEvidence rdf:type owl:ObjectProperty ;
              rdfs:range :Evidence ;
              rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-             skos:definition "indicates evidence forming a basis for risk evaluation" ;
+             skos:definition "indicates evidence forming a baisis for risk evaluation" ;
              skos:prefLabel "hasEvidence" .
 
 
@@ -100,12 +100,14 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
 
 
 ###  https://w3id.org/statbarnsdc#hasStringValue
-:hasStringValue rdf:type owl:DatatypeProperty .
+:hasStringValue rdf:type owl:DatatypeProperty ;
+                rdfs:range xsd:string .
 
 
 #################################################################
 #    Classes
 #################################################################
+
 
 ###  https://w3id.org/statbarnsdc#AdditiveNoise
 :AdditiveNoise rdf:type owl:Class ;
@@ -1097,7 +1099,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                  ] ,
                                  [ rdf:type owl:Restriction ;
                                    owl:onProperty :hasEvidence ;
-                                   owl:allValuesFrom :Evidence
+                                   owl:allValuesFrom :DoFEvidence
                                  ] ;
                  rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                  skos:definition "To check model's residual degrees of Freedom (DoF) meets  or exceeds the specified value of MinimumDoF." ;
@@ -1129,7 +1131,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                        ] ,
                                        [ rdf:type owl:Restriction ;
                                          owl:onProperty :hasEvidence ;
-                                         owl:allValuesFrom :Evidence
+                                         owl:allValuesFrom :CountTableEvidence
                                        ] ;
                        rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                        skos:definition "To check the sizes if subgroups (e.g. table cells) meet or exceed the specified value of MinimumThreshold." ;
@@ -1213,7 +1215,15 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                          ] ,
                          [ rdf:type owl:Restriction ;
                            owl:onProperty :hasEvidence ;
-                           owl:allValuesFrom :Evidence
+                           owl:allValuesFrom :NegativeNumberCountEvidence
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasEvidence ;
+                           owl:allValuesFrom :SumValueEvidence
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasEvidence ;
+                           owl:allValuesFrom :TopNSumValueEvidence
                          ] ;
          rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
          skos:definition "NK test utilises the value specified as Nvalue and Kvalue." ;
@@ -1321,7 +1331,19 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                ] ,
                                [ rdf:type owl:Restriction ;
                                  owl:onProperty :hasEvidence ;
-                                 owl:allValuesFrom :Evidence
+                                 owl:allValuesFrom :MaxNumberEvidence
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasEvidence ;
+                                 owl:allValuesFrom :NegativeNumberCountEvidence
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasEvidence ;
+                                 owl:allValuesFrom :SumValueEvidence
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasEvidence ;
+                                 owl:allValuesFrom :Top2SumValueEvidence
                                ] ;
                rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                skos:definition "PQ test utilises the value specified as PRatio" ;
@@ -1441,7 +1463,11 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                             ] ,
                                             [ rdf:type owl:Restriction ;
                                               owl:onProperty :hasEvidence ;
-                                              owl:allValuesFrom :Evidence
+                                              owl:allValuesFrom :DependentVariableEvidence
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :hasEvidence ;
+                                              owl:allValuesFrom :IndependentVariableEvidence
                                             ] ;
                             rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                             skos:definition "To check for presence of linked tables and utilises value from PresenceOfLinkedTables. This will typically be a manual process" ;
@@ -1485,7 +1511,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                      ] ,
                                      [ rdf:type owl:Restriction ;
                                        owl:onProperty :hasEvidence ;
-                                       owl:allValuesFrom :Evidence
+                                       owl:allValuesFrom :CountTableEvidence
                                      ] ;
                      rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                      skos:definition "To check for presence of zeros and utilises value from PresenceOfZero." ;
@@ -1577,7 +1603,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                    ] ,
                                    [ rdf:type owl:Restriction ;
                                      owl:onProperty :hasEvidence ;
-                                     owl:allValuesFrom :Evidence
+                                     owl:allValuesFrom :ZerosAreDisclosiveEvidence
                                    ] ;
                    rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                    skos:definition "Indicates if a zerocheck is required and utilises the value from ZeroCheckDecider." ;
@@ -1688,7 +1714,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                    ] ,
                                    [ rdf:type owl:Restriction ;
                                      owl:onProperty :hasEvidence ;
-                                     owl:allValuesFrom :Evidence
+                                     owl:allValuesFrom :IndependentVariableEvidence
                                    ] ;
                    rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                    skos:definition " To check whether the data related to statbarn is disclosive and utilises value from StatbarnRelevantShowData." ;
@@ -1893,6 +1919,15 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                       rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                       skos:definition "A simple bivariate correlation between two variables" ;
                       skos:prefLabel "ZeroOrderCorrelation" .
+
+
+###  https://w3id.org/statbarnsdc#ZerosAreDisclosiveEvidence
+:ZerosAreDisclosiveEvidence rdf:type owl:Class ;
+                            rdfs:subClassOf :Evidence ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :hasBooleanValue ;
+                                              owl:someValuesFrom xsd:boolean
+                                            ] .
 
 
 ###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
