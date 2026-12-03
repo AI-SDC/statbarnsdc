@@ -306,13 +306,13 @@ td {
     "https://schema.org/dateIssued": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-11-19"
+        "@value": "2026-12-03"
       }
     ],
     "https://schema.org/dateModified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-11-19"
+        "@value": "2026-12-03"
       }
     ],
     "https://schema.org/description": [
@@ -390,13 +390,13 @@ td {
             <dt>
               <a class="hover_property" href="http://purl.org/dc/terms/modified" title="Date on which the resource was changed. Defined in DCMI Metadata Terms">Date Modified</a>
             </dt>
-            <dd><p>2026-12-1</p></dd>
+            <dd><p>2026-12-03</p></dd>
           </div>
           <div>
             <dt>
               <a class="hover_property" href="http://purl.org/dc/terms/issued" title="Date of formal issuance of the resource. Defined in DCMI Metadata Terms">Date Issued</a>
             </dt>
-            <dd><p>2026-12-1</p></dd>
+            <dd><p>2026-12-03</p></dd>
           </div>
           <div>
             <dt>
@@ -456,14 +456,12 @@ td {
           </div>
         </dl>
       </div>
-      <dt>
-        <strong>StatbarnSDC Ontology Download</strong>
-      </dt>
-  <ul>
+      <b>StatbarnSDC Ontology Download</b>
+<ul>
     <li><a href="statbarnsdc.ttl">Turtle (.ttl)</a></li>
     <li><a href="statbarnsdc.rdf">RDF/XML (.rdf)</a></li>
     <li><a href="statbarnsdc.jsonld">JSON-LD (.jsonld)</a></li>
-  </ul>
+</ul>
       <div class="section" id="classes">
         <h2>Classes</h2>
         <div class="property entity" id="AdditiveNoise">
@@ -1809,12 +1807,6 @@ td {
                   </li>
                   <li>
                     <span>
-                      <a href="#ProportionalHazardsRegression">ProportionalHazardsRegression</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
                       <a href="#GeneralLinearModel">GeneralLinearModel</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
@@ -1917,6 +1909,12 @@ td {
                   </li>
                   <li>
                     <span>
+                      <a href="#ProportionalHazardsRegression">ProportionalHazardsRegression</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
                       <a href="#StandardisedRegressionCoefficients">StandardisedRegressionCoefficients</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
@@ -1956,6 +1954,68 @@ td {
             </tr>
           </table>
         </div>
+        <div class="property entity" id="CountTableEvidence">
+          <h3>CountTableEvidence
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/statbarnsdc#CountTableEvidence</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
+              </th>
+              <td>
+                <a href="https://w3id.org/statbarnsdc">https://w3id.org/statbarnsdc</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>CountTableEvidence Definition</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#Evidence">Evidence</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/restriction" title="Convenience property for things that subclass owl:Restriction. Defined in Ontology Documentation Profile">Restriction</a>
+              </th>
+              <td>
+                <span>
+                  <span>
+                    <span>
+                      <a href="#hasDecimalValue">hasDecimalValue</a>
+                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                    </span>
+                    <span>
+                      <span class="cardinality">some</span>
+                      <span>
+                        <span>
+                          <a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a>
+                          <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                        </span>
+                      </span>
+                    </span><br>
+                  </span>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
         <div class="property entity" id="Covariates">
           <h3>Covariates
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
@@ -1980,44 +2040,6 @@ td {
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
               <td><p>Continuous or categorical variables that are included in a statistical model to account for or control their effect on the outcome variable.</p></td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#CorrelationCoefficients">CorrelationCoefficients</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-          </table>
-        </div>
-        <div class="property entity" id="ProportionalHazardsRegression">
-          <h3>ProportionalHazardsRegression
-            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-          </h3>
-          <table>
-            <tr>
-              <th>IRI</th>
-              <td>
-                <code>https://w3id.org/statbarnsdc#ProportionalHazardsRegression</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
-              </th>
-              <td>
-                <a href="https://w3id.org/statbarnsdc">https://w3id.org/statbarnsdc</a>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
-              </th>
-              <td><p>A regression model used in survival analysis to examine the relationship between survival time and one or more predictor variables.</p></td>
             </tr>
             <tr>
               <th>
@@ -2146,6 +2168,68 @@ td {
             </tr>
           </table>
         </div>
+        <div class="property entity" id="DependentVariableEvidence">
+          <h3>DependentVariableEvidence
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/statbarnsdc#DependentVariableEvidence</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
+              </th>
+              <td>
+                <a href="https://w3id.org/statbarnsdc">https://w3id.org/statbarnsdc</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>DependentVariableEvidence definition</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#Evidence">Evidence</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/restriction" title="Convenience property for things that subclass owl:Restriction. Defined in Ontology Documentation Profile">Restriction</a>
+              </th>
+              <td>
+                <span>
+                  <span>
+                    <span>
+                      <a href="#hasStringValue">hasStringValue</a>
+                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                    </span>
+                    <span>
+                      <span class="cardinality">some</span>
+                      <span>
+                        <span>
+                          <a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>
+                          <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                        </span>
+                      </span>
+                    </span><br>
+                  </span>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
         <div class="property entity" id="Differencing">
           <h3>Differencing
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
@@ -2225,7 +2309,7 @@ td {
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                               <a href="#Noise">Noise</a> OR <a href="#Suppression">Suppression</a>
+                              <a href="#Noise">Noise</a> OR <a href="#Suppression">Suppression</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -2309,6 +2393,68 @@ td {
                 <span>
                   <a href="#StatisticalHypothesisTests">StatisticalHypothesisTests</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="DoFEvidence">
+          <h3>DoFEvidence
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/statbarnsdc#DoFEvidence</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
+              </th>
+              <td>
+                <a href="https://w3id.org/statbarnsdc">https://w3id.org/statbarnsdc</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>DoFEvidence Definition</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#Evidence">Evidence</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/restriction" title="Convenience property for things that subclass owl:Restriction. Defined in Ontology Documentation Profile">Restriction</a>
+              </th>
+              <td>
+                <span>
+                  <span>
+                    <span>
+                      <a href="#hasDecimalValue">hasDecimalValue</a>
+                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                    </span>
+                    <span>
+                      <span class="cardinality">some</span>
+                      <span>
+                        <span>
+                          <a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a>
+                          <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                        </span>
+                      </span>
+                    </span><br>
+                  </span>
                 </span>
               </td>
             </tr>
@@ -2410,7 +2556,7 @@ td {
                           <span>
                             <span>
                               <a href="#Noise">Noise</a> OR <a href="#OutlierRemoval">OutlierRemoval</a> OR <a href="#Rounding">Rounding</a> OR <a href="#Suppression">Suppression</a>
-                              <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
                         </span><br>
@@ -2649,6 +2795,75 @@ td {
                   <a href="#hasEvidence">hasEvidence</a>
                   <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
+              </th>
+              <td>
+                <ul>
+                  <li>
+                    <span>
+                      <a href="#CountTableEvidence">CountTableEvidence</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#DependentVariableEvidence">DependentVariableEvidence</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#DoFEvidence">DoFEvidence</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#IndependentVariableEvidence">IndependentVariableEvidence</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#MaxNumberEvidence">MaxNumberEvidence</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#NegativeNumberCountEvidence">NegativeNumberCountEvidence</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#SumValueEvidence">SumValueEvidence</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#Top2SumValueEvidence">Top2SumValueEvidence</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#TopNSumValueEvidence">TopNSumValueEvidence</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#ZerosAreDisclosiveEvidence">ZerosAreDisclosiveEvidence</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                </ul>
               </td>
             </tr>
           </table>
@@ -3662,6 +3877,68 @@ td {
                 <span>
                   <a href="#StatisticalHypothesisTests">StatisticalHypothesisTests</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="IndependentVariableEvidence">
+          <h3>IndependentVariableEvidence
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/statbarnsdc#IndependentVariableEvidence</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
+              </th>
+              <td>
+                <a href="https://w3id.org/statbarnsdc">https://w3id.org/statbarnsdc</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>IndependentVariableEvidence definition</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#Evidence">Evidence</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/restriction" title="Convenience property for things that subclass owl:Restriction. Defined in Ontology Documentation Profile">Restriction</a>
+              </th>
+              <td>
+                <span>
+                  <span>
+                    <span>
+                      <a href="#hasStringValue">hasStringValue</a>
+                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                    </span>
+                    <span>
+                      <span class="cardinality">some</span>
+                      <span>
+                        <span>
+                          <a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>
+                          <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                        </span>
+                      </span>
+                    </span><br>
+                  </span>
                 </span>
               </td>
             </tr>
@@ -4722,7 +4999,6 @@ td {
                           <span>
                             <span>
                               <a href="#Aggregation">Aggregation</a> OR <a href="#Noise">Noise</a> OR <a href="#OutlierRemoval">OutlierRemoval</a> OR <a href="#Suppression">Suppression</a>
-
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -4882,6 +5158,68 @@ td {
                 <span>
                   <a href="#StatisticalHypothesisTests">StatisticalHypothesisTests</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="MaxNumberEvidence">
+          <h3>MaxNumberEvidence
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/statbarnsdc#MaxNumberEvidence</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
+              </th>
+              <td>
+                <a href="https://w3id.org/statbarnsdc">https://w3id.org/statbarnsdc</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>MaxNumberEvidence definition</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#Evidence">Evidence</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/restriction" title="Convenience property for things that subclass owl:Restriction. Defined in Ontology Documentation Profile">Restriction</a>
+              </th>
+              <td>
+                <span>
+                  <span>
+                    <span>
+                      <a href="#hasDecimalValue">hasDecimalValue</a>
+                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                    </span>
+                    <span>
+                      <span class="cardinality">some</span>
+                      <span>
+                        <span>
+                          <a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a>
+                          <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                        </span>
+                      </span>
+                    </span><br>
+                  </span>
                 </span>
               </td>
             </tr>
@@ -5256,7 +5594,7 @@ td {
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="#Evidence">Evidence</a>
+                              <a href="#DoFEvidence">DoFEvidence</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -5410,7 +5748,7 @@ td {
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="#Evidence">Evidence</a>
+                              <a href="#CountTableEvidence">CountTableEvidence</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -5819,7 +6157,45 @@ td {
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="#Evidence">Evidence</a>
+                              <a href="#NegativeNumberCountEvidence">NegativeNumberCountEvidence</a>
+                              <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                            </span>
+                          </span>
+                        </span><br>
+                      </span>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <span>
+                        <span>
+                          <a href="#hasEvidence">hasEvidence</a>
+                          <sup class="sup-op" title="OWL Object Property">op</sup>
+                        </span>
+                        <span>
+                          <span class="cardinality">only</span>
+                          <span>
+                            <span>
+                              <a href="#SumValueEvidence">SumValueEvidence</a>
+                              <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                            </span>
+                          </span>
+                        </span><br>
+                      </span>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <span>
+                        <span>
+                          <a href="#hasEvidence">hasEvidence</a>
+                          <sup class="sup-op" title="OWL Object Property">op</sup>
+                        </span>
+                        <span>
+                          <span class="cardinality">only</span>
+                          <span>
+                            <span>
+                              <a href="#TopNSumValueEvidence">TopNSumValueEvidence</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -5924,6 +6300,68 @@ td {
                 <span>
                   <a href="#StatisticalHypothesisTests">StatisticalHypothesisTests</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="NegativeNumberCountEvidence">
+          <h3>NegativeNumberCountEvidence
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/statbarnsdc#NegativeNumberCountEvidence</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
+              </th>
+              <td>
+                <a href="https://w3id.org/statbarnsdc">https://w3id.org/statbarnsdc</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>NegativeNumberCountEvidence definition</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#Evidence">Evidence</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/restriction" title="Convenience property for things that subclass owl:Restriction. Defined in Ontology Documentation Profile">Restriction</a>
+              </th>
+              <td>
+                <span>
+                  <span>
+                    <span>
+                      <a href="#hasDecimalValue">hasDecimalValue</a>
+                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                    </span>
+                    <span>
+                      <span class="cardinality">some</span>
+                      <span>
+                        <span>
+                          <a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a>
+                          <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                        </span>
+                      </span>
+                    </span><br>
+                  </span>
                 </span>
               </td>
             </tr>
@@ -6312,7 +6750,64 @@ td {
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="#Evidence">Evidence</a>
+                              <a href="#MaxNumberEvidence">MaxNumberEvidence</a>
+                              <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                            </span>
+                          </span>
+                        </span><br>
+                      </span>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <span>
+                        <span>
+                          <a href="#hasEvidence">hasEvidence</a>
+                          <sup class="sup-op" title="OWL Object Property">op</sup>
+                        </span>
+                        <span>
+                          <span class="cardinality">only</span>
+                          <span>
+                            <span>
+                              <a href="#NegativeNumberCountEvidence">NegativeNumberCountEvidence</a>
+                              <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                            </span>
+                          </span>
+                        </span><br>
+                      </span>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <span>
+                        <span>
+                          <a href="#hasEvidence">hasEvidence</a>
+                          <sup class="sup-op" title="OWL Object Property">op</sup>
+                        </span>
+                        <span>
+                          <span class="cardinality">only</span>
+                          <span>
+                            <span>
+                              <a href="#SumValueEvidence">SumValueEvidence</a>
+                              <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                            </span>
+                          </span>
+                        </span><br>
+                      </span>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <span>
+                        <span>
+                          <a href="#hasEvidence">hasEvidence</a>
+                          <sup class="sup-op" title="OWL Object Property">op</sup>
+                        </span>
+                        <span>
+                          <span class="cardinality">only</span>
+                          <span>
+                            <span>
+                              <a href="#Top2SumValueEvidence">Top2SumValueEvidence</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -6920,7 +7415,26 @@ td {
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="#Evidence">Evidence</a>
+                              <a href="#DependentVariableEvidence">DependentVariableEvidence</a>
+                              <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                            </span>
+                          </span>
+                        </span><br>
+                      </span>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <span>
+                        <span>
+                          <a href="#hasEvidence">hasEvidence</a>
+                          <sup class="sup-op" title="OWL Object Property">op</sup>
+                        </span>
+                        <span>
+                          <span class="cardinality">only</span>
+                          <span>
+                            <span>
+                              <a href="#IndependentVariableEvidence">IndependentVariableEvidence</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -7133,7 +7647,7 @@ td {
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="#Evidence">Evidence</a>
+                              <a href="#CountTableEvidence">CountTableEvidence</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -7284,6 +7798,44 @@ td {
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
               <td><p>A regression model used to predict the probability of a binary outcome by applying the inverse standard normal cumulative distribution function.</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#CorrelationCoefficients">CorrelationCoefficients</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="ProportionalHazardsRegression">
+          <h3>ProportionalHazardsRegression
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/statbarnsdc#ProportionalHazardsRegression</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
+              </th>
+              <td>
+                <a href="https://w3id.org/statbarnsdc">https://w3id.org/statbarnsdc</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>A regression model used in survival analysis to examine the relationship between survival time and one or more predictor variables.</p></td>
             </tr>
             <tr>
               <th>
@@ -7532,7 +8084,7 @@ td {
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="#Evidence">Evidence</a>
+                              <a href="#ZerosAreDisclosiveEvidence">ZerosAreDisclosiveEvidence</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -8205,7 +8757,7 @@ td {
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="#Evidence">Evidence</a>
+                              <a href="#IndependentVariableEvidence">IndependentVariableEvidence</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -8685,6 +9237,68 @@ td {
             </tr>
           </table>
         </div>
+        <div class="property entity" id="SumValueEvidence">
+          <h3>SumValueEvidence
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/statbarnsdc#SumValueEvidence</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
+              </th>
+              <td>
+                <a href="https://w3id.org/statbarnsdc">https://w3id.org/statbarnsdc</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>SumValueEvidence definition</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#Evidence">Evidence</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/restriction" title="Convenience property for things that subclass owl:Restriction. Defined in Ontology Documentation Profile">Restriction</a>
+              </th>
+              <td>
+                <span>
+                  <span>
+                    <span>
+                      <a href="#hasDecimalValue">hasDecimalValue</a>
+                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                    </span>
+                    <span>
+                      <span class="cardinality">some</span>
+                      <span>
+                        <span>
+                          <a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a>
+                          <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                        </span>
+                      </span>
+                    </span><br>
+                  </span>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
         <div class="property entity" id="Suppression">
           <h3>Suppression
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
@@ -8888,6 +9502,130 @@ td {
                 <span>
                   <a href="#CorrelationCoefficients">CorrelationCoefficients</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="Top2SumValueEvidence">
+          <h3>Top2SumValueEvidence
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/statbarnsdc#Top2SumValueEvidence</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
+              </th>
+              <td>
+                <a href="https://w3id.org/statbarnsdc">https://w3id.org/statbarnsdc</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>Top2SumValueEvidence definition</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#Evidence">Evidence</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/restriction" title="Convenience property for things that subclass owl:Restriction. Defined in Ontology Documentation Profile">Restriction</a>
+              </th>
+              <td>
+                <span>
+                  <span>
+                    <span>
+                      <a href="#hasDecimalValue">hasDecimalValue</a>
+                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                    </span>
+                    <span>
+                      <span class="cardinality">some</span>
+                      <span>
+                        <span>
+                          <a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a>
+                          <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                        </span>
+                      </span>
+                    </span><br>
+                  </span>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="TopNSumValueEvidence">
+          <h3>TopNSumValueEvidence
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/statbarnsdc#TopNSumValueEvidence</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
+              </th>
+              <td>
+                <a href="https://w3id.org/statbarnsdc">https://w3id.org/statbarnsdc</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>TopNValueEvidence definition</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#Evidence">Evidence</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/restriction" title="Convenience property for things that subclass owl:Restriction. Defined in Ontology Documentation Profile">Restriction</a>
+              </th>
+              <td>
+                <span>
+                  <span>
+                    <span>
+                      <a href="#hasDecimalValue">hasDecimalValue</a>
+                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                    </span>
+                    <span>
+                      <span class="cardinality">some</span>
+                      <span>
+                        <span>
+                          <a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a>
+                          <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                        </span>
+                      </span>
+                    </span><br>
+                  </span>
                 </span>
               </td>
             </tr>
@@ -9294,11 +10032,59 @@ td {
             </tr>
           </table>
         </div>
+        <div class="property entity" id="ZerosAreDisclosiveEvidence">
+          <h3>Zeros Are Disclosive Evidence
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/statbarnsdc#ZerosAreDisclosiveEvidence</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#Evidence">Evidence</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/restriction" title="Convenience property for things that subclass owl:Restriction. Defined in Ontology Documentation Profile">Restriction</a>
+              </th>
+              <td>
+                <span>
+                  <span>
+                    <span>
+                      <a href="#hasBooleanValue">hasBooleanValue</a>
+                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                    </span>
+                    <span>
+                      <span class="cardinality">some</span>
+                      <span>
+                        <span>
+                          <a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a>
+                          <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                        </span>
+                      </span>
+                    </span><br>
+                  </span>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
       </div>
       <div class="section" id="objectproperties">
         <h2>Object Properties</h2>
         <div class="property entity" id="hasEvidence">
-          <h3>has evidence
+          <h3>hasEvidence
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -9307,6 +10093,20 @@ td {
               <td>
                 <code>https://w3id.org/statbarnsdc#hasEvidence</code>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
+              </th>
+              <td>
+                <a href="https://w3id.org/statbarnsdc">https://w3id.org/statbarnsdc</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>indicates evidence forming a baisis for risk evaluation</p></td>
             </tr>
             <tr>
               <th>
@@ -9390,6 +10190,27 @@ td {
               </th>
               <td>
                 <a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="hasStringValue">
+          <h3>has string value
+            <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/statbarnsdc#hasStringValue</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
+              </th>
+              <td>
+                <a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>
               </td>
             </tr>
           </table>
@@ -9515,6 +10336,7 @@ td {
         </table>
       </div>
     </div>
+
     <div id="pylode">
       <p>made by 
         <a href="https://github.com/rdflib/pyLODE">
@@ -9626,6 +10448,9 @@ td {
               <a href="#CorrelationCoefficients">CorrelationCoefficients</a>
             </li>
             <li>
+              <a href="#CountTableEvidence">CountTableEvidence</a>
+            </li>
+            <li>
               <a href="#Covariates">Covariates</a>
             </li>
             <li>
@@ -9638,6 +10463,9 @@ td {
               <a href="#Crosstabs">Crosstabs</a>
             </li>
             <li>
+              <a href="#DependentVariableEvidence">DependentVariableEvidence</a>
+            </li>
+            <li>
               <a href="#Differencing">Differencing</a>
             </li>
             <li>
@@ -9645,6 +10473,9 @@ td {
             </li>
             <li>
               <a href="#DiscriminantValidity">DiscriminantValidity</a>
+            </li>
+            <li>
+              <a href="#DoFEvidence">DoFEvidence</a>
             </li>
             <li>
               <a href="#Dominance">Dominance</a>
@@ -9717,6 +10548,9 @@ td {
             </li>
             <li>
               <a href="#IndependentTtests">IndependentTtests</a>
+            </li>
+            <li>
+              <a href="#IndependentVariableEvidence">IndependentVariableEvidence</a>
             </li>
             <li>
               <a href="#InterquartileRange">InterquartileRange</a>
@@ -9797,6 +10631,9 @@ td {
               <a href="#MauchlySphericityTest">MauchlySphericityTest</a>
             </li>
             <li>
+              <a href="#MaxNumberEvidence">MaxNumberEvidence</a>
+            </li>
+            <li>
               <a href="#Maximum">Maximum</a>
             </li>
             <li>
@@ -9855,6 +10692,9 @@ td {
             </li>
             <li>
               <a href="#NagelkerkeRSquared">NagelkerkeRSquared</a>
+            </li>
+            <li>
+              <a href="#NegativeNumberCountEvidence">NegativeNumberCountEvidence</a>
             </li>
             <li>
               <a href="#Noise">Noise</a>
@@ -10001,6 +10841,9 @@ td {
               <a href="#Sum">Sum</a>
             </li>
             <li>
+              <a href="#SumValueEvidence">SumValueEvidence</a>
+            </li>
+            <li>
               <a href="#Suppression">Suppression</a>
             </li>
             <li>
@@ -10014,6 +10857,12 @@ td {
             </li>
             <li>
               <a href="#ThreeStageLeastSquares">ThreeStageLeastSquares</a>
+            </li>
+            <li>
+              <a href="#Top2SumValueEvidence">Top2SumValueEvidence</a>
+            </li>
+            <li>
+              <a href="#TopNSumValueEvidence">TopNSumValueEvidence</a>
             </li>
             <li>
               <a href="#TrimmedMean">TrimmedMean</a>
@@ -10045,6 +10894,9 @@ td {
             <li>
               <a href="#ZeroOrderCorrelation">ZeroOrderCorrelation</a>
             </li>
+            <li>
+              <a href="#ZerosAreDisclosiveEvidence">Zeros Are Disclosive Evidence</a>
+            </li>
           </ul>
         </li>
         <li>
@@ -10053,7 +10905,7 @@ td {
           </h4>
           <ul class="second">
             <li>
-              <a href="#hasEvidence">has evidence</a>
+              <a href="#hasEvidence">hasEvidence</a>
             </li>
           </ul>
         </li>
@@ -10067,6 +10919,9 @@ td {
             </li>
             <li>
               <a href="#hasDecimalValue">hasDecimalValue</a>
+            </li>
+            <li>
+              <a href="#hasStringValue">has string value</a>
             </li>
           </ul>
         </li>
@@ -10140,8 +10995,7 @@ td {
         </li>
       </ul>
     </div>
-
-  <!-- DPV and Risk OWL Serialisation Details -->
+   <!-- DPV and Risk OWL Serialisation Details -->
     <h2>Imported Classes and Properties from DPV and its Risk Extension (OWL Serialisation)</h2>
 
         <div style="width: 75% ; max-width: 75% ; margin-left: 0 ; margin-right: auto ;" class="property entity" id="dpv-owl:Risk">
@@ -10158,7 +11012,7 @@ td {
                 isDefinedBy
               </th>
               <td>
-                https://w3id.org/dpv/owl <br> The DPV OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.2/dpv/dpv-owl.ttl">DPV OWL serialisation</a>
+                https://w3id.org/dpv/owl <br> The DPV OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.3/dpv/dpv-owl.ttl">DPV OWL serialisation</a>
               </td>
             </tr>
           </table>
@@ -10179,7 +11033,7 @@ td {
                 isDefinedBy
               </th>
               <td>
-                https://w3id.org/dpv/owl <br> The DPV OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.2/dpv/dpv-owl.ttl">DPV OWL serialisation</a>
+                https://w3id.org/dpv/owl <br> The DPV OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.3/dpv/dpv-owl.ttl">DPV OWL serialisation</a>
               </td>
             </tr>
 
@@ -10200,7 +11054,7 @@ td {
                 isDefinedBy
               </th>
               <td>
-                https://w3id.org/dpv/owl <br> The DPV OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.2/dpv/dpv-owl.ttl">DPV OWL serialisation</a>
+                https://w3id.org/dpv/owl <br> The DPV OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.3/dpv/dpv-owl.ttl">DPV OWL serialisation</a>
               </td>
             </tr>
 
@@ -10222,7 +11076,7 @@ td {
                 isDefinedBy
               </th>
               <td>
-                https://w3id.org/dpv/owl <br> The DPV OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.2/dpv/dpv-owl.ttl">DPV OWL serialisation</a>
+                https://w3id.org/dpv/owl <br> The DPV OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.3/dpv/dpv-owl.ttl">DPV OWL serialisation</a>
               </td>
             </tr>
 
@@ -10242,7 +11096,7 @@ td {
                 isDefinedBy
               </th>
               <td>
-                https://w3id.org/dpv/risk/owl <br> The Risk OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.2/risk/risk-owl.ttl">Risk OWL serialisation</a>
+                https://w3id.org/dpv/risk/owl <br> The Risk OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.3/risk/risk-owl.ttl">Risk OWL serialisation</a>
               </td>
             </tr>
 
@@ -10263,7 +11117,7 @@ td {
                 isDefinedBy
               </th>
               <td>
-                https://w3id.org/dpv/risk/owl <br> The Risk OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.2/risk/risk-owl.ttl">Risk OWL serialisation</a>
+                https://w3id.org/dpv/risk/owl <br> The Risk OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.3/risk/risk-owl.ttl">Risk OWL serialisation</a>
               </td>
             </tr>
           </table>
@@ -10283,7 +11137,7 @@ td {
                 isDefinedBy
               </th>
               <td>
-                https://w3id.org/dpv/risk/owl <br> The Risk OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.2/risk/risk-owl.ttl">Risk OWL serialisation</a>
+                https://w3id.org/dpv/risk/owl <br> The Risk OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.3/risk/risk-owl.ttl">Risk OWL serialisation</a>
               </td>
             </tr>
 
@@ -10305,7 +11159,7 @@ td {
                 isDefinedBy
               </th>
               <td>
-                https://w3id.org/dpv/owl <br> The DPV OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.2/dpv/dpv-owl.ttl">DPV OWL serialisation</a>
+                https://w3id.org/dpv/owl <br> The DPV OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.3/dpv/dpv-owl.ttl">DPV OWL serialisation</a>
               </td>
             </tr>
           </table>
@@ -10325,7 +11179,7 @@ td {
                 isDefinedBy
               </th>
               <td>
-               https://w3id.org/dpv/owl <br> The DPV OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.2/dpv/dpv-owl.ttl">DPV OWL serialisation</a>
+               https://w3id.org/dpv/owl <br> The DPV OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.3/dpv/dpv-owl.ttl">DPV OWL serialisation</a>
               </td>
             </tr>
           </table>
@@ -10345,7 +11199,7 @@ td {
                 isDefinedBy
               </th>
               <td>
-                https://w3id.org/dpv/owl <br> The DPV OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.2/dpv/dpv-owl.ttl">DPV OWL serialisation</a>
+                https://w3id.org/dpv/owl <br> The DPV OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.3/dpv/dpv-owl.ttl">DPV OWL serialisation</a>
               </td>
             </tr>
           </table>
@@ -10365,7 +11219,7 @@ td {
                 isDefinedBy
               </th>
               <td>
-                https://w3id.org/dpv/owl <br> The DPV OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.2/dpv/dpv-owl.ttl">DPV OWL serialisation</a>
+                https://w3id.org/dpv/owl <br> The DPV OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.3/dpv/dpv-owl.ttl">DPV OWL serialisation</a>
               </td>
             </tr>
           </table>
@@ -10385,7 +11239,7 @@ td {
                 isDefinedBy
               </th>
               <td>
-                https://w3id.org/dpv/owl <br> The DPV OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.2/dpv/dpv-owl.ttl">DPV OWL serialisation</a>
+                https://w3id.org/dpv/owl <br> The DPV OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.3/dpv/dpv-owl.ttl">DPV OWL serialisation</a>
               </td>
             </tr>
           </table>
@@ -10405,7 +11259,7 @@ td {
                 isDefinedBy
               </th>
               <td>
-                https://w3id.org/dpv/risk/owl <br> The Risk OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.2/risk/risk-owl.ttl">Risk OWL serialisation</a>
+                https://w3id.org/dpv/risk/owl <br> The Risk OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.3/risk/risk-owl.ttl">Risk OWL serialisation</a>
               </td>
             </tr>
           </table>
@@ -10425,11 +11279,10 @@ td {
                 isDefinedBy
               </th>
               <td>
-                https://w3id.org/dpv/risk/owl <br> The Risk OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.2/risk/risk-owl.ttl">Risk OWL serialisation</a>
+                https://w3id.org/dpv/risk/owl <br> The Risk OWL serialisation can be found on DPV github Repo: <a href="https://github.com/w3c-cg/dpv/blob/master/2.3/risk/risk-owl.ttl">Risk OWL serialisation</a>
               </td>
             </tr>
           </table>
         </div>
-
   </body>
 </html>
