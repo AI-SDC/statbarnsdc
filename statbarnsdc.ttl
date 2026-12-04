@@ -1,4 +1,6 @@
 @prefix : <https://w3id.org/statbarnsdc#> .
+@prefix ns: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix org: <http://www.w3.org/ns/org#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
@@ -6,9 +8,12 @@
 @prefix bibo: <http://purl.org/ontology/bibo/> .
 @prefix dcam: <http://purl.org/dc/dcam/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix prof: <http://www.w3.org/ns/dx/prof/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
+@prefix scoro: <http://purl.org/spar/scoro/> .
 @prefix schema: <https://schema.org/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix dpv-owl: <https://w3id.org/dpv/owl#> .
@@ -16,10 +21,11 @@
 @base <https://w3id.org/statbarnsdc#> .
 
 <https://w3id.org/statbarnsdc> rdf:type owl:Ontology ;
-                                owl:versionIRI <https://w3id.org/statbarnsdc/1.0> ;
-                                owl:imports <https://w3id.org/dpv/2.2/owl#> ,
-                                            <https://w3id.org/dpv/2.2/risk/owl#> ;
-                                dcterms:bibliographicCitation "Trupti Padiya, Jim Smith, Felix Ritchie, Elizabeth Green, Amy Tilbrook, StatbarnSDC Ontology - Version 1.0, https://w3id.org/statbarnsdc" ;
+                                owl:versionIRI <https://w3id.org/statbarnsdc/1.1> ;
+                                owl:imports <http://www.w3.org/ns/prov-o-20130430> ,
+                                            <https://w3id.org/dpv/2.3/owl#> ,
+                                            <https://w3id.org/dpv/2.3/risk/owl#> ;
+                                dcterms:bibliographicCitation "Trupti Padiya, Jim Smith, Felix Ritchie, Elizabeth Green, Amy Tilbrook, StatbarnSDC Ontology, https://w3id.org/statbarnsdc" ;
                                 dcterms:contributor """Jim Smith - University of the West of England (UWE Bristol), ORCID:0000-0001-7908-1859
 
 Felix Ritchie - University of the West of England (UWE Bristol), ORCID:0000-0003-4097-4021
@@ -31,23 +37,23 @@ Amy Tilbrook - University of Edinburgh, Health Data Research UK, ORCID:0000-0002
                                 dcterms:creator "Trupti Padiya - University of the West of England (UWE Bristol), ORCID:0000-0003-4514-4473 " ;
                                 dcterms:description "An Ontology for the Statbarn Framework used in Output Statistical Disclosure Control (OSDC)." ;
                                 dcterms:identifier "https://w3id.org/statbarnsdc" ;
-                                dcterms:issued "2025-12-12"^^xsd:date ;
+                                dcterms:issued "2026-12-04"^^xsd:date ;
                                 dcterms:license <https://opensource.org/licenses/MIT> ;
-                                dcterms:modified "2026-06-24"^^xsd:date ;
+                                dcterms:modified "2026-12-04"^^xsd:date ;
                                 dcterms:publisher "University of the West of England (UWE Bristol)" ;
                                 dcterms:source "https://doi.org/10.5281/zenodo.10054628" ;
                                 dcterms:title "StatbarnSDC Ontology" ;
                                 bibo:doi "https://doi.org/10.5281/zenodo.17143221" ;
                                 bibo:status "http://purl.org/ontology/bibo/status/peerReviewed" ,
-                                            "http://purl.org/ontology/bibo/status/unpublished" ;
+                                            "http://purl.org/ontology/bibo/status/published" ;
                                 vann:preferredNamespacePrefix "sdc" ;
                                 vann:preferredNamespaceUri "https://w3id.org/statbarnsdc#" ;
-                                owl:versionInfo 1.0 ;
+                                owl:versionInfo 1.1 ;
                                 skos:scopeNote "The concepts described in the ontology are in accordance with the Statbarn framework used in Output Statistical Disclosure Control." ;
                                 foaf:logo <https://w3id.org/StatbarnSDC.png> ;
                                 schema:includedInDataCatalog <https://doi.org/10.5281/zenodo.22011818> ;
                                 schema:isbasedon "https://doi.org/10.5281/zenodo.17143221" ;
-                                schema:version "1.0" .
+                                schema:version "1.1" .
 
 #################################################################
 #    Annotation properties
@@ -59,6 +65,18 @@ schema:includedInDataCatalog rdf:type owl:AnnotationProperty .
 
 ###  https://schema.org/isbasedon
 schema:isbasedon rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  https://w3id.org/statbarnsdc#hasEvidence
+:hasEvidence rdf:type owl:ObjectProperty ;
+             rdfs:range :Evidence ;
+             rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+             skos:definition "Indicates evidence forming a basis for risk evaluation" ;
+             skos:prefLabel "hasEvidence" .
 
 
 #################################################################
@@ -79,6 +97,14 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                  rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                  skos:definition "Indicates a decimal value" ;
                  skos:prefLabel "hasDecimalValue" .
+
+
+###  https://w3id.org/statbarnsdc#hasStringValue
+:hasStringValue rdf:type owl:DatatypeProperty ;
+                rdfs:range xsd:string ;
+                rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                skos:definition "Indicates a string value" ;
+                skos:prefLabel "hasStringValue" .
 
 
 #################################################################
@@ -121,7 +147,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
 :AnalysisOfVariance rdf:type owl:Class ;
                     rdfs:subClassOf :StatisticalHypothesisTests ;
                     rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                    skos:definition "Also reffered to as ANOVA is a statistical method used to compare the means of three or more groups." ;
+                    skos:definition "Also referred to as ANOVA, this statistical method compares the means and variances of three or more groups to see if any are significantly different." ;
                     skos:prefLabel "AnalysisOfVariance" .
 
 
@@ -213,7 +239,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                     owl:someValuesFrom :Dominance
                                   ] ;
                   rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                  skos:definition "Calculated ratios refer to measures investigating relationship, comparison or relative magnitude between variables. These can includes odds ratios, risk ratios, or hazard ratios." ;
+                  skos:definition "Calculated ratios refer to measures investigating relationship, comparison or relative magnitude between variables. These can include odds ratios, risk ratios, or hazard ratios." ;
                   skos:prefLabel "CalculatedRatios" .
 
 
@@ -237,7 +263,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
 :CellKeyRounding rdf:type owl:Class ;
                  rdfs:subClassOf :Rounding ;
                  rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                 skos:definition "Cell values in tables are rounded based on a key or algorithm to reduce risk." ;
+                 skos:definition "A form of mitigation where cell values in tables are rounded based on a key or algorithm to reduce risk. For example, the rounding base might increase with the size of the cell values." ;
                  skos:prefLabel "CellKeyRounding" .
 
 
@@ -353,6 +379,18 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                          skos:prefLabel "CorrelationCoefficients" .
 
 
+###  https://w3id.org/statbarnsdc#CountTableEvidence
+:CountTableEvidence rdf:type owl:Class ;
+                    rdfs:subClassOf :Evidence ,
+                                    [ rdf:type owl:Restriction ;
+                                      owl:onProperty :hasDecimalValue ;
+                                      owl:someValuesFrom xsd:decimal
+                                    ] ;
+                    rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                    skos:definition "Sizes of sub-groups defined by an analysis- for example the cell counts in a table." ;
+                    skos:prefLabel "CountTableEvidence" .
+
+
 ###  https://w3id.org/statbarnsdc#Covariates
 :Covariates rdf:type owl:Class ;
             rdfs:subClassOf :CorrelationCoefficients ;
@@ -385,6 +423,18 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
            skos:prefLabel "Crosstabs" .
 
 
+###  https://w3id.org/statbarnsdc#DependentVariableEvidence
+:DependentVariableEvidence rdf:type owl:Class ;
+                           rdfs:subClassOf :Evidence ,
+                                           [ rdf:type owl:Restriction ;
+                                             owl:onProperty :hasStringValue ;
+                                             owl:someValuesFrom xsd:string
+                                           ] ;
+                           rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                           skos:definition "List of dependent variables reported on in an analysis" ;
+                           skos:prefLabel "DependentVariableEvidence" .
+
+
 ###  https://w3id.org/statbarnsdc#Differencing
 :Differencing rdf:type owl:Class ;
               rdfs:subClassOf dpv-owl:Risk ,
@@ -405,7 +455,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                                   ]
                               ] ;
               rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-              skos:definition "A risk that combining multiple outputs allows to deduce sensitive information about individuals by analyzing changes or differences between them." ;
+              skos:definition "A risk that combining multiple outputs allows inference of sensitive information about individuals by analyzing changes or differences between the outputs." ;
               skos:prefLabel "Differencing" .
 
 
@@ -423,6 +473,18 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                       rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                       skos:definition "Extent to which a construct or measurement is truly distinct from other constructs, showing it measures what it is intended to and not something else." ;
                       skos:prefLabel "DiscriminantValidity" .
+
+
+###  https://w3id.org/statbarnsdc#DoFEvidence
+:DoFEvidence rdf:type owl:Class ;
+             rdfs:subClassOf :Evidence ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :hasDecimalValue ;
+                               owl:someValuesFrom xsd:decimal
+                             ] ;
+             rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+             skos:definition "Residual degrees of freedom for an analysis: the count of number of observations minus the number of learned parameters." ;
+             skos:prefLabel "DoFEvidence" .
 
 
 ###  https://w3id.org/statbarnsdc#Dominance
@@ -487,6 +549,14 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
             skos:prefLabel "EtaSquared" .
 
 
+###  https://w3id.org/statbarnsdc#Evidence
+:Evidence rdf:type owl:Class ;
+          rdfs:subClassOf prov:Entity ;
+          rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+          skos:definition "Evidence about outputs that form part of evaluation against configurable OSDC rules to support decisions." ;
+          skos:prefLabel "Evidence" .
+
+
 ###  https://w3id.org/statbarnsdc#FactorAnalysis
 :FactorAnalysis rdf:type owl:Class ;
                 rdfs:subClassOf :CalculatedRatios ;
@@ -519,8 +589,8 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
 :FrequencyTable rdf:type owl:Class ;
                 rdfs:subClassOf :Frequencies ;
                 rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                skos:definition "This class covers frequencies, i.e, counts of things, either in tables (most common), in certain graphs such as histograms or bar charts, or single as in a description of the number of survey participants. This also includes frequencies expressed as a proportion of some total." ;
-                skos:prefLabel "FreqeuncyTable" .
+                skos:definition "TAn output that displays counts of things, either in tables (most common), in certain graphs such as histograms or bar charts, or single as in a description of the number of survey participants. This also includes frequencies expressed as a proportion of some total." ;
+                skos:prefLabel "FrequencyTable" .
 
 
 ###  https://w3id.org/statbarnsdc#FriedmanTest
@@ -663,7 +733,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                   owl:allValuesFrom dpv-owl:RiskLevel
                                 ] ;
                 rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                skos:definition "A risk of tables or outputs that allow sensitive information to be inferred indirectly through calculations or combinations of published data." ;
+                skos:definition "The risk that tables or outputs may allow sensitive information to be inferred indirectly through combinations with published data." ;
                 skos:prefLabel "ImplicitTables" .
 
 
@@ -673,6 +743,18 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                    rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                    skos:definition "Statistical test used to compare the means of two independent groups to determine if there is a significant difference between them." ;
                    skos:prefLabel "IndependentTtests" .
+
+
+###  https://w3id.org/statbarnsdc#IndependentVariableEvidence
+:IndependentVariableEvidence rdf:type owl:Class ;
+                             rdfs:subClassOf :Evidence ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty :hasStringValue ;
+                                               owl:someValuesFrom xsd:string
+                                             ] ;
+                             rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                             skos:definition "List of independent variables (factors) considered in an analysis." ;
+                             skos:prefLabel "IndependentVariableEvidence" .
 
 
 ###  https://w3id.org/statbarnsdc#InterquartileRange
@@ -691,7 +773,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                           owl:someValuesFrom xsd:decimal
                         ] ;
         rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-        skos:definition "A threshold parameter used in the NK disclosure risk test to determine whether a small number of records dominate a cell’s contribution, indicating potential disclosure risk." ;
+        skos:definition "A threshold parameter used in the NK disclosure risk test to determine whether a small number of records (N) account for more than K% of a cell's total, indicating potential disclosure risk." ;
         skos:prefLabel "KValue" .
 
 
@@ -898,7 +980,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                             ]
                         ] ;
         rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-        skos:definition "The risk that statistical outputs are based on very few independent pieces of information make it easier to deduce individual data or sensitive values." ;
+        skos:definition "The risk that statistical outputs, such as regression models, that fit a number of parameters using only a few independent pieces of information, make it easy to deduce individual data or sensitive values." ;
         skos:prefLabel "LowDOF" .
 
 
@@ -932,6 +1014,18 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                        rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                        skos:definition "A statistical test used in repeated-measures ANOVA to assess whether the variances of the differences between all combinations of related groups are equal." ;
                        skos:prefLabel "MauchlySphericityTest" .
+
+
+###  https://w3id.org/statbarnsdc#MaxNumberEvidence
+:MaxNumberEvidence rdf:type owl:Class ;
+                   rdfs:subClassOf :Evidence ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :hasDecimalValue ;
+                                     owl:someValuesFrom xsd:decimal
+                                   ] ;
+                   rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                   skos:definition "The maximum value of a particular variable amongst all observations in a (sub)group." ;
+                   skos:prefLabel "MaxNumberEvidence" .
 
 
 ###  https://w3id.org/statbarnsdc#Maximum
@@ -990,7 +1084,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                               owl:someValuesFrom xsd:decimal
                             ] ;
             rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-            skos:definition "The lowest acceptable number of 'residual degrees of freedom'  required for a statistical output to be considered safe from disclosure risk. Calculated as the number of independent data points minus the number of learned paramters in a model." ;
+            skos:definition "The lowest acceptable number of 'residual degrees of freedom'  required for a statistical output to be considered safe from disclosure risk. Calculated as the number of independent data points minus the number of learned parameters in a model." ;
             skos:prefLabel "MinimumDOF" .
 
 
@@ -1004,9 +1098,13 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                  [ rdf:type owl:Restriction ;
                                    owl:onProperty dpv-owl:hasHumanInvolvement ;
                                    owl:allValuesFrom dpv-owl:HumanInvolvement
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :hasEvidence ;
+                                   owl:allValuesFrom :DoFEvidence
                                  ] ;
                  rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                 skos:definition "To check model's residual degrees of Freedom (DoF) meets  or exceeds the specified value of MinimumDoF." ;
+                 skos:definition "Check that assesses whether a model's residual degrees of Freedom (DoF) meets  or exceeds the value specified in the risk appetite (MinimumDoF)." ;
                  skos:prefLabel "MinimumDoFCheck" .
 
 
@@ -1032,9 +1130,13 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                        [ rdf:type owl:Restriction ;
                                          owl:onProperty dpv-owl:hasHumanInvolvement ;
                                          owl:allValuesFrom dpv-owl:HumanInvolvement
+                                       ] ,
+                                       [ rdf:type owl:Restriction ;
+                                         owl:onProperty :hasEvidence ;
+                                         owl:allValuesFrom :CountTableEvidence
                                        ] ;
                        rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                       skos:definition "To check the sizes if subgroups (e.g. table cells) meet or exceed the specified value of MinimumThreshold." ;
+                       skos:definition "Check that assesses whether the observed sizes of subgroups (e.g. table cells) meet or exceed the value specified in the risk appetite (MinimumThreshold)." ;
                        skos:prefLabel "MinimumThresholdCheck" .
 
 
@@ -1078,7 +1180,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
 :MultipleRounding rdf:type owl:Class ;
                   rdfs:subClassOf :Rounding ;
                   rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                  skos:definition "Values are rounded to the nearest multiple of a chosen base to reduce disclosure risk." ;
+                  skos:definition "Mitigation strategy where values are rounded to the nearest multiple of a chosen base to reduce disclosure risk." ;
                   skos:prefLabel "MultipleRounding" .
 
 
@@ -1086,7 +1188,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
 :MultiplicativeNoise rdf:type owl:Class ;
                      rdfs:subClassOf :Noise ;
                      rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                     skos:definition "Original data values are multiplied by random factors to mask individual contributions to reduce disclosure risk." ;
+                     skos:definition "Mitigation strategy where original data values are multiplied by random factors to mask individual contributions and so reduce disclosure risk." ;
                      skos:prefLabel "MultiplicativeNoise" .
 
 
@@ -1094,7 +1196,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
 :MultivariateAnalysisOfVariance rdf:type owl:Class ;
                                 rdfs:subClassOf :CorrelationCoefficients ;
                                 rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                                skos:definition "Also reffered to as MANOVA, is a statistical technique that tests for differences across groups on two or more dependent variables simultaneously." ;
+                                skos:definition "Also referred to as MANOVA, is a statistical technique that tests for differences across groups on two or more dependent variables simultaneously." ;
                                 skos:prefLabel "MultivariateAnalysisOfVariance" .
 
 
@@ -1112,9 +1214,21 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                          [ rdf:type owl:Restriction ;
                            owl:onProperty dpv-owl:hasHumanInvolvement ;
                            owl:allValuesFrom dpv-owl:HumanInvolvement
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasEvidence ;
+                           owl:allValuesFrom :NegativeNumberCountEvidence
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasEvidence ;
+                           owl:allValuesFrom :SumValueEvidence
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasEvidence ;
+                           owl:allValuesFrom :TopNSumValueEvidence
                          ] ;
          rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-         skos:definition "NK test utilises the value specified as Nvalue and Kvalue." ;
+         skos:definition "A check for dominance that assesses whether a small number (NValue) of contributors account for more than a percentage (KValue) of the cell's total." ;
          skos:prefLabel "NKCheck" .
 
 
@@ -1126,7 +1240,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                           owl:someValuesFrom xsd:decimal
                         ] ;
         rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-        skos:definition "A threshold specifying the minimum number of observations required in a cell or output to ensure it meets disclosure control criteria." ;
+        skos:definition "A threshold parameter used in the NK disclosure risk test to determine whether a small number of records (Nvalue) account for more than K% of a cell's total, indicating potential disclosure risk." ;
         skos:prefLabel "NValue" .
 
 
@@ -1136,6 +1250,18 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                     rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                     skos:definition "A pseudo R-squared measure for logistic regression." ;
                     skos:prefLabel "NagelkerkeRSquared" .
+
+
+###  https://w3id.org/statbarnsdc#NegativeNumberCountEvidence
+:NegativeNumberCountEvidence rdf:type owl:Class ;
+                             rdfs:subClassOf :Evidence ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty :hasDecimalValue ;
+                                               owl:someValuesFrom xsd:decimal
+                                             ] ;
+                             rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                             skos:definition "The number of negative values present is a (sub) group" ;
+                             skos:prefLabel "NegativeNumberCountEvidence" .
 
 
 ###  https://w3id.org/statbarnsdc#Noise
@@ -1158,7 +1284,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                                 owl:someValuesFrom :LowCount
                                               ] ;
                               rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                              skos:definition "Non-linear concentration ratios are statistical measures used to assess degree of concentration or dispersion. The most common of these are the Herfindahl–Hirschman index." ;
+                              skos:definition "Statistical measures used to assess degree of concentration or dispersion. The most common of these are the Herfindahl–Hirschman index." ;
                               skos:prefLabel "NonLinearConcentrationRatios" .
 
 
@@ -1166,7 +1292,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
 :NumericalAggregation rdf:type owl:Class ;
                       rdfs:subClassOf :Aggregation ;
                       rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                      skos:definition "Summarizing or combining individual numerical values to reduce disclosure risk" ;
+                      skos:definition "Mitigation strategy where individual numerical values are summarized or combined." ;
                       skos:prefLabel "NumericalAggregation" .
 
 
@@ -1190,7 +1316,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
 :OutlierRemoval rdf:type owl:Class ;
                 rdfs:subClassOf risk-owl:MitigationControl ;
                 rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                skos:definition "Extreme or unusual values are removed or masked to prevent identification of individuals and reduce disclosure risk." ;
+                skos:definition "Mitigation strategy where extreme or unusual values are removed or masked to prevent identification of individuals." ;
                 skos:prefLabel "OutlierRemoval" .
 
 
@@ -1204,9 +1330,25 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                [ rdf:type owl:Restriction ;
                                  owl:onProperty dpv-owl:hasHumanInvolvement ;
                                  owl:allValuesFrom dpv-owl:HumanInvolvement
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasEvidence ;
+                                 owl:allValuesFrom :MaxNumberEvidence
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasEvidence ;
+                                 owl:allValuesFrom :NegativeNumberCountEvidence
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasEvidence ;
+                                 owl:allValuesFrom :SumValueEvidence
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasEvidence ;
+                                 owl:allValuesFrom :Top2SumValueEvidence
                                ] ;
                rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-               skos:definition "PQ test utilises the value specified as PRatio" ;
+               skos:definition "Check for dominance that assesses how well the second largest contributor in a group can infer the value of the largest contributor. The test is whether the sum of all the other contributions are less than Pratio percent of the largest." ;
                skos:prefLabel "PPercentCheck" .
 
 
@@ -1218,7 +1360,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                           owl:someValuesFrom xsd:decimal
                         ] ;
         rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-        skos:definition "A measure used to assess the proportion of a cell’s value contributed by a single or small group of individuals, indicating potential dominance and disclosure risk." ;
+        skos:definition "The threshold value that the sum of the contributors (excluding the two highest values) must reach to protect the confidentiality of the highest contributor. Expressed as a percentage of the highest value." ;
         skos:prefLabel "PRatio" .
 
 
@@ -1320,9 +1462,17 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                             [ rdf:type owl:Restriction ;
                                               owl:onProperty dpv-owl:hasHumanInvolvement ;
                                               owl:allValuesFrom dpv-owl:HumanInvolvement
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :hasEvidence ;
+                                              owl:allValuesFrom :DependentVariableEvidence
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :hasEvidence ;
+                                              owl:allValuesFrom :IndependentVariableEvidence
                                             ] ;
                             rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                            skos:definition "To check for presence of linked tables and utilises value from PresenceOfLinkedTables. This will typically be a manual process" ;
+                            skos:definition "Check for the presence of linked tables that might introduce secondary disclosure risks such as Differencing, even if each table alone does not disclose individual data. This will typically be a manual process." ;
                             skos:prefLabel "PresenceOfLinkedTableCheck" .
 
 
@@ -1334,7 +1484,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                           owl:someValuesFrom xsd:boolean
                                         ] ;
                         rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                        skos:definition "A measure specifying if there is a possibility that sensitive information can be inferred by combining multiple related tables, even if each table alone does not disclose individual data." ;
+                        skos:definition "Value specifying whether linked tables exist within the same batch of outputs. Ideally this would include previously published outputs from the same dataset." ;
                         skos:prefLabel "PresenceOfLinkedTables" .
 
 
@@ -1346,7 +1496,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                   owl:someValuesFrom xsd:boolean
                                 ] ;
                 rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                skos:definition "A mesure specifying there are cells with a value of zero, which can reveal information about the absence of certain individuals or events." ;
+                skos:definition "A measure specifying whether an output reports on subgroups (such as table cells)  of size zero." ;
                 skos:prefLabel "PresenceOfZero" .
 
 
@@ -1360,9 +1510,13 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                      [ rdf:type owl:Restriction ;
                                        owl:onProperty dpv-owl:hasHumanInvolvement ;
                                        owl:allValuesFrom dpv-owl:HumanInvolvement
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :hasEvidence ;
+                                       owl:allValuesFrom :CountTableEvidence
                                      ] ;
                      rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                     skos:definition "To check for presence of zeros and utilises value from PresenceOfZero." ;
+                     skos:definition "Check for the risk of ClassDisclosure that uses information about whether there are empty subgroups via the value PresenceOfZero." ;
                      skos:prefLabel "PresenceOfZeroCheck" .
 
 
@@ -1396,6 +1550,14 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
         rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
         skos:definition "A regression model used to predict the probability of a binary outcome by applying the inverse standard normal cumulative distribution function." ;
         skos:prefLabel "Probit" .
+
+
+###  https://w3id.org/statbarnsdc#ProportionalHazardsRegression
+:ProportionalHazardsRegression rdf:type owl:Class ;
+                               rdfs:subClassOf :CorrelationCoefficients ;
+                               rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                               skos:definition "A regression model used in survival analysis to examine the relationship between survival time and one or more predictor variables." ;
+                               skos:prefLabel "ProportionalHazardsRegression" .
 
 
 ###  https://w3id.org/statbarnsdc#PseudoRSquared
@@ -1440,9 +1602,13 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                    [ rdf:type owl:Restriction ;
                                      owl:onProperty dpv-owl:hasHumanInvolvement ;
                                      owl:allValuesFrom dpv-owl:HumanInvolvement
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :hasEvidence ;
+                                     owl:allValuesFrom :ZerosAreDisclosiveEvidence
                                    ] ;
                    rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                   skos:definition "Indicates if a zerocheck is required and utilises the value from ZeroCheckDecider." ;
+                   skos:definition "Indicates if the PresenceOfZeroCheck for ClassDisclosure is required. This utilises the value from ZeroCheckDecider." ;
                    skos:prefLabel "RequiredZeroCheck" .
 
 
@@ -1458,7 +1624,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
 :Rounding rdf:type owl:Class ;
           rdfs:subClassOf risk-owl:MitigationControl ;
           rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-          skos:definition "Numerical values are rounded to a specified precision to reduce the risk." ;
+          skos:definition "Mitigation strategies where numerical values are rounded to a specified precision to reduce the disclosure risk." ;
           skos:prefLabel "Rounding" .
 
 
@@ -1466,7 +1632,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
 :ScatterGraph rdf:type owl:Class ;
               rdfs:subClassOf :Frequencies ;
               rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-              skos:definition "Also reffered to as scatter plot, a chart that displays individual data points on a two-dimensional plane, showing the relationship or correlation between two continuous variables." ;
+              skos:definition "Also referred to as scatter plot, a chart that displays individual data points on a two-dimensional plane, showing the relationship or correlation between two continuous variables." ;
               skos:prefLabel "ScatterGraph" .
 
 
@@ -1474,7 +1640,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
 :SecondarySuppression rdf:type owl:Class ;
                       rdfs:subClassOf :Suppression ;
                       rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                      skos:definition "The additional suppression of non-sensitive cells in a table to prevent disclosure." ;
+                      skos:definition "The additional suppression of non-sensitive cells in a table to prevent disclosure.Usually needed when row, column, or overall totals are present in a table, and the overall total may be available elsewhere." ;
                       skos:prefLabel "SecondarySuppression" .
 
 
@@ -1533,7 +1699,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
 ###  https://w3id.org/statbarnsdc#Statbarn
 :Statbarn rdf:type owl:Class ;
           rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-          skos:definition "The Statbarn taxonomy is a framework that classifies types of statisticalanalyses by their disclosure characteristics, including risk, exceptions, and mitigation measures for its use in output statistical disclosure control." ;
+          skos:definition "The Statbarn taxonomy is a framework that classifies types of statistical analyses by their disclosure characteristics, including risk, exceptions, and mitigation measures. Designed for use in output statistical disclosure control." ;
           skos:prefLabel "Statbarn" .
 
 
@@ -1547,9 +1713,13 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                    [ rdf:type owl:Restriction ;
                                      owl:onProperty dpv-owl:hasHumanInvolvement ;
                                      owl:allValuesFrom dpv-owl:HumanInvolvement
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :hasEvidence ;
+                                     owl:allValuesFrom :IndependentVariableEvidence
                                    ] ;
                    rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                   skos:definition " To check whether the data related to statbarn is disclosive and utilises value from StatbarnRelevantShowData." ;
+                   skos:definition "Manual check for the presence of other information that might make an output disclosive. Uses the value from StatbarnRelevantShowData." ;
                    skos:prefLabel "StatbarnDataCheck" .
 
 
@@ -1593,11 +1763,23 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
      skos:prefLabel "Sum" .
 
 
+###  https://w3id.org/statbarnsdc#SumValueEvidence
+:SumValueEvidence rdf:type owl:Class ;
+                  rdfs:subClassOf :Evidence ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :hasDecimalValue ;
+                                    owl:someValuesFrom xsd:decimal
+                                  ] ;
+                  rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                  skos:definition "The sum of the values present in a (sub)group." ;
+                  skos:prefLabel "SumValueEvidence" .
+
+
 ###  https://w3id.org/statbarnsdc#Suppression
 :Suppression rdf:type owl:Class ;
              rdfs:subClassOf risk-owl:MitigationControl ;
              rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-             skos:definition "Sensitive cells or values are deliberately withheld or hidden to prevent disclosure risk." ;
+             skos:definition "Mitigation strategies where sensitive cells or values are deliberately withheld or hidden to prevent disclosure risk." ;
              skos:prefLabel "Suppression" .
 
 
@@ -1613,7 +1795,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
 :TargetedNoise rdf:type owl:Class ;
                rdfs:subClassOf :Noise ;
                rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-               skos:definition "Noise is selectively added to specific high-risk values or records to reduce disclosure risk." ;
+               skos:definition "Mitigation strategies where noise is selectively added to specific high-risk values or records to reduce disclosure risk." ;
                skos:prefLabel "TargetedNoise" .
 
 
@@ -1631,6 +1813,30 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                         rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                         skos:definition "An econometric method that estimates systems of simultaneous equations by combining Two-Stage Least Squares (2SLS) with seemingly unrelated regression." ;
                         skos:prefLabel "ThreeStageLeastSquares" .
+
+
+###  https://w3id.org/statbarnsdc#Top2SumValueEvidence
+:Top2SumValueEvidence rdf:type owl:Class ;
+                      rdfs:subClassOf :Evidence ,
+                                      [ rdf:type owl:Restriction ;
+                                        owl:onProperty :hasDecimalValue ;
+                                        owl:someValuesFrom xsd:decimal
+                                      ] ;
+                      rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                      skos:definition "The sum of the largest two values present in a (sub) group." ;
+                      skos:prefLabel "Top2SumValueEvidence" .
+
+
+###  https://w3id.org/statbarnsdc#TopNSumValueEvidence
+:TopNSumValueEvidence rdf:type owl:Class ;
+                      rdfs:subClassOf :Evidence ,
+                                      [ rdf:type owl:Restriction ;
+                                        owl:onProperty :hasDecimalValue ;
+                                        owl:someValuesFrom xsd:decimal
+                                      ] ;
+                      rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                      skos:definition "The sum of the largest N values present in a (sub) group." ;
+                      skos:prefLabel "TopNSumValueEvidence" .
 
 
 ###  https://w3id.org/statbarnsdc#TrimmedMean
@@ -1705,7 +1911,7 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                                     owl:someValuesFrom xsd:boolean
                                   ] ;
                   rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
-                  skos:definition "A measure that specifies if a zero check will be necessary for a TRE or any other organisation." ;
+                  skos:definition " measure that specifies whether a PresenceOfZero check is needed. Setting this to False allows a TRE to specify their risk appetite that ClassDisclosure has low Impact for a given dataset." ;
                   skos:prefLabel "ZeroCheckDecider" .
 
 
@@ -1715,6 +1921,18 @@ schema:isbasedon rdf:type owl:AnnotationProperty .
                       rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
                       skos:definition "A simple bivariate correlation between two variables" ;
                       skos:prefLabel "ZeroOrderCorrelation" .
+
+
+###  https://w3id.org/statbarnsdc#ZerosAreDisclosiveEvidence
+:ZerosAreDisclosiveEvidence rdf:type owl:Class ;
+                            rdfs:subClassOf :Evidence ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :hasBooleanValue ;
+                                              owl:someValuesFrom xsd:boolean
+                                            ] ;
+                            rdfs:isDefinedBy "https://w3id.org/statbarnsdc" ;
+                            skos:definition "Setting this to False allows a TRE to specify their risk appetite that ClassDisclosure has low Impact for a given dataset." ;
+                            skos:prefLabel "ZerosAreDisclosiveEvidence" .
 
 
 ###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
